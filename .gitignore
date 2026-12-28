@@ -1,0 +1,29 @@
+# Arquivos temporários do Delphi
+*.dcu
+*.identcache
+*.local
+*.stat
+*.map
+*.drc
+*.rsm
+*.dsk
+*.~*
+
+# Executáveis e arquivos de compilação
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.obj
+*.o
+
+# Pastas de compilação
+Win32/
+Win64/
+Debug/
+Release/
+__history/
+
+# Configurações locais
+*.groupproj.local
+*.proj.local
