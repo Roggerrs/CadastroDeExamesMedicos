@@ -86,3 +86,8 @@ Novas funcionalidades e melhorias serão implementadas gradualmente.
 ---
 
 Desenvolvido como projeto de estudos em Delphi / Object Pascal.
+
+## 🖥️ Interface do sistema
+
+<img width="1464" height="1820" alt="img_cadastroMedico" src="https://github.com/user-attachments/assets/612afa85-f502-40e6-bcc9-1981a6cf5682" />
+
